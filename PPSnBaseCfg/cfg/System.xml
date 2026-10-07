@@ -4,6 +4,7 @@
 
 	<server>
 		<load>DEM.PPSn</load>
+		<load>Microsoft.Build.Locator</load>
 	</server>
 
 	<http>
