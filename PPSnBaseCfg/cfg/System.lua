@@ -353,7 +353,8 @@ System.ExecuteBackup = function (name : string) : bool
 			end;
 
 			if args ~= nil then
-				if not executeBackup(Db.GetDatabase(k), args.CheckDb or true, args.BeforeActions, args.AfterActions, args.Split) then
+				local db = Db.GetDatabase(k, false);
+				if db ~= nil and not executeBackup(db, args.CheckDb or true, args.BeforeActions, args.AfterActions, args.Split) then
 					failed = failed + 1;
 				end;
 			end;
