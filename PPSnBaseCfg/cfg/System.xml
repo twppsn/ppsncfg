@@ -152,7 +152,7 @@
 			</pps:view>
 		</pps:register>
 
-		<?des-begin sqlmaindb?>
+		<?des-begin sqlmaindb~=nil?>
 		<pps:register source="main">
 
 			<!-- object fields -->
